@@ -1,0 +1,234 @@
+{
+  "metadata": {
+    "generated": "2025-10-25T01:37:00Z",
+    "totalImages": 10,
+    "categories": {
+      "hero": 3,
+      "gallery": 3,
+      "thumbnails": 4
+    }
+  },
+  "images": {
+    "hero": [
+      {
+        "name": "hero-main.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/optimized/hero-main.jpg",
+        "relativePath": "images/optimized/hero-main.jpg",
+        "dimensions": {
+          "width": 1920,
+          "height": 1080
+        },
+        "fileSize": "235KB",
+        "quality": 85,
+        "source": "hero-1.jpg (426x240 upscaled)",
+        "description": "Main hero image - cafe exterior/view"
+      },
+      {
+        "name": "hero-gallery-1.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/optimized/hero-gallery-1.jpg",
+        "relativePath": "images/optimized/hero-gallery-1.jpg",
+        "dimensions": {
+          "width": 1920,
+          "height": 1080
+        },
+        "fileSize": "418KB",
+        "quality": 85,
+        "source": "gallery-1.jpg (1920x1080 native)",
+        "description": "Hero image - interior or product view"
+      },
+      {
+        "name": "hero-gallery-2.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/optimized/hero-gallery-2.jpg",
+        "relativePath": "images/optimized/hero-gallery-2.jpg",
+        "dimensions": {
+          "width": 1920,
+          "height": 1080
+        },
+        "fileSize": "177KB",
+        "quality": 85,
+        "source": "gallery-2.jpg (608x1080 extended)",
+        "description": "Hero image - portrait oriented view extended"
+      }
+    ],
+    "gallery": [
+      {
+        "name": "gallery-1.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/optimized/gallery-1.jpg",
+        "relativePath": "images/optimized/gallery-1.jpg",
+        "dimensions": {
+          "width": 800,
+          "height": 450
+        },
+        "fileSize": "74KB",
+        "quality": 80,
+        "source": "gallery-1.jpg (1920x1080 resized)",
+        "description": "Gallery image - interior or product view"
+      },
+      {
+        "name": "gallery-2.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/optimized/gallery-2.jpg",
+        "relativePath": "images/optimized/gallery-2.jpg",
+        "dimensions": {
+          "width": 338,
+          "height": 600
+        },
+        "fileSize": "42KB",
+        "quality": 80,
+        "source": "gallery-2.jpg (608x1080 resized, aspect ratio preserved)",
+        "description": "Gallery image - portrait oriented view"
+      },
+      {
+        "name": "streetview-1.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/optimized/streetview-1.jpg",
+        "relativePath": "images/optimized/streetview-1.jpg",
+        "dimensions": {
+          "width": 800,
+          "height": 600
+        },
+        "fileSize": "42KB",
+        "quality": 80,
+        "source": "streetview-1.jpg (203x100 upscaled)",
+        "description": "Street view of cafe exterior"
+      }
+    ],
+    "thumbnails": [
+      {
+        "name": "gallery-1.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/thumbnails/gallery-1.jpg",
+        "relativePath": "images/thumbnails/gallery-1.jpg",
+        "dimensions": {
+          "width": 400,
+          "height": 225
+        },
+        "fileSize": "19KB",
+        "quality": 75,
+        "source": "gallery-1.jpg (1920x1080 resized, aspect ratio preserved)",
+        "description": "Thumbnail for gallery-1"
+      },
+      {
+        "name": "gallery-2.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/thumbnails/gallery-2.jpg",
+        "relativePath": "images/thumbnails/gallery-2.jpg",
+        "dimensions": {
+          "width": 169,
+          "height": 300
+        },
+        "fileSize": "12KB",
+        "quality": 75,
+        "source": "gallery-2.jpg (608x1080 resized, aspect ratio preserved)",
+        "description": "Thumbnail for gallery-2"
+      },
+      {
+        "name": "hero-1.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/thumbnails/hero-1.jpg",
+        "relativePath": "images/thumbnails/hero-1.jpg",
+        "dimensions": {
+          "width": 400,
+          "height": 300
+        },
+        "fileSize": "23KB",
+        "quality": 75,
+        "source": "hero-1.jpg (426x240 resized and cropped)",
+        "description": "Thumbnail for hero image"
+      },
+      {
+        "name": "streetview-1.jpg",
+        "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/thumbnails/streetview-1.jpg",
+        "relativePath": "images/thumbnails/streetview-1.jpg",
+        "dimensions": {
+          "width": 400,
+          "height": 300
+        },
+        "fileSize": "15KB",
+        "quality": 75,
+        "source": "streetview-1.jpg (203x100 upscaled and cropped)",
+        "description": "Thumbnail for street view"
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "name": "hero-1.jpg",
+      "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/downloaded/hero-1.jpg",
+      "relativePath": "images/downloaded/hero-1.jpg",
+      "originalUrl": "https://lh3.googleusercontent.com/gps-cs-s/AC9h4noHpPjLe0gfTMcooIgjMgwRHmCW9B6hpyp4NCEUe47ntTU2HfsWHcFSMz2QrmOOzCsBm3r83o467O7bcQ-SzDnhZlj3gutv_MJ_9tbxwoiozZOC8jhGNnr5JX0i6VO4e9yGCUd4=w426-h240-k-no",
+      "dimensions": {
+        "width": 426,
+        "height": 240
+      },
+      "fileSize": "38KB"
+    },
+    {
+      "name": "gallery-1.jpg",
+      "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/downloaded/gallery-1.jpg",
+      "relativePath": "images/downloaded/gallery-1.jpg",
+      "originalUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwKGxWWJ7SvrqMh6sdRjV-rwa2FwlYRRnumcrWsi7ef1q6OUvrg3ZSMxLM_55aOCuuT_ct97JFBQJMcHjt7UUdFY2_XjTzsFXUVBJvzK7FFGGFYdzx7oUSZR5Y6ZdH8e2NGV409=w1920-h1080-k-no",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "fileSize": "672KB"
+    },
+    {
+      "name": "gallery-2.jpg",
+      "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/downloaded/gallery-2.jpg",
+      "relativePath": "images/downloaded/gallery-2.jpg",
+      "originalUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw2CQjozBLEbfSdrCl3PSXBGEYPN9dxZbVlGZwFuaqIAK36LMgPWLuq9Isg9K6MTt9SxF5ikiP6lsSojpXKXvW0C8L91poJ9RKIvoM-cKXjvGmG7XicxuUP8ufG8BUUruoikHM=w1920-h1080-k-no",
+      "dimensions": {
+        "width": 608,
+        "height": 1080
+      },
+      "fileSize": "135KB"
+    },
+    {
+      "name": "streetview-1.jpg",
+      "path": "/Users/m./berlinwebsites/341_Cafe & Getränke Bar/cafe_getr_nke_bar/images/downloaded/streetview-1.jpg",
+      "relativePath": "images/downloaded/streetview-1.jpg",
+      "originalUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3OH9cydHxqdiM5essaXxvA&cb_client=maps_sv.tactile.gps&w=203&h=100&yaw=35.226616&pitch=0&thumbfov=100",
+      "dimensions": {
+        "width": 203,
+        "height": 100
+      },
+      "fileSize": "8.5KB"
+    }
+  ],
+  "optimization": {
+    "totalOriginalSize": "853.5KB",
+    "totalOptimizedSize": "988KB",
+    "totalThumbnailSize": "69KB",
+    "tools": "ImageMagick 7",
+    "settings": {
+      "hero": {
+        "targetDimensions": "1920x1080",
+        "quality": 85,
+        "strip": true
+      },
+      "gallery": {
+        "targetDimensions": "800x600",
+        "quality": 80,
+        "strip": true,
+        "aspectRatio": "preserved where appropriate"
+      },
+      "thumbnails": {
+        "targetDimensions": "400x300",
+        "quality": 75,
+        "strip": true
+      }
+    }
+  },
+  "usage": {
+    "recommended": {
+      "hero": "Use hero-gallery-1.jpg as primary hero image (best quality, native 1920x1080)",
+      "alternateHero": "hero-gallery-2.jpg or hero-main.jpg for variety",
+      "gallery": "All gallery images suitable for photo galleries and content sections",
+      "thumbnails": "Use for preview cards, lazy loading placeholders"
+    },
+    "notes": [
+      "Hero images optimized for full-width banners at 1920x1080",
+      "Gallery images maintain aspect ratios for flexible layouts",
+      "Thumbnails suitable for preview cards and mobile views",
+      "All images stripped of EXIF data for privacy and smaller file sizes",
+      "Progressive JPEG encoding for better web performance"
+    ]
+  }
+}
